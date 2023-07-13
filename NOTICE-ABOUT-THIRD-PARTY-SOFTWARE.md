@@ -5,7 +5,7 @@ Hello and thank you for choosing Zimaboard, a product of IceWhale Technology! Yo
 
 Here's what you need to know:
 
-1. **LIMITED SUPPORT**: We at IceWhale Technology provide comprehensive support for CasaOS, our software developed specifically for Zimaboard. However, when it comes to any other programs or applications included in the Linux operating system (i.e., the Third Party Software), we can't guarantee that we can solve every problem. We'll do our best to assist you, but our ability to fix issues with these programs is limited.
+1. **LIMITED SUPPORT**: We at IceWhale Technology provide comprehensive support for CasaOS, our personal cloud software compatible with Zimaboard. However, when it comes to any other programs or applications included in the Linux operating system (i.e., the Third Party Software), we can't guarantee that we can solve every problem. We'll do our best to assist you, but our ability to fix issues with these programs is limited.
 
 2. **AS IS**: The Third Party Software comes "as is." We cannot guarantee its perfection or that it will always meet your specific requirements. You use these programs at your own risk.
 
