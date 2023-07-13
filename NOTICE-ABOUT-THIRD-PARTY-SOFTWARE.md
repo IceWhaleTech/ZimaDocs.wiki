@@ -9,7 +9,7 @@ Here's what you need to know:
 
 2. **AS IS**: The Third Party Software comes "as is." We cannot guarantee its perfection or that it will always meet your specific requirements. You use these programs at your own risk.
 
-3. **WEB INTERFACE**: CasaOS, our software, is accessed through a web interface available at `http://casaos.local` by default. Please note that only the features presented in this web interface are fully supported by the IceWhale team. If you encounter any issues or have questions related to CasaOS, feel free to reach out to us at support@zimaboard.com.
+3. **WEB INTERFACE**: CasaOS, our software, is accessed through a web interface available at `http://casaos.local` by default. Please note that only the features presented in this web interface are fully supported by the IceWhale team. If you encounter any issues or have questions related to CasaOS, feel free to reach out to us at support@icewhale.org.
 
 4. **YOU'RE IN CHARGE**: If any issues arise with the Third Party Software, we cannot be held responsible. By using our Zimaboard, you agree to assume responsibility for any problems that may occur with these programs.
 
