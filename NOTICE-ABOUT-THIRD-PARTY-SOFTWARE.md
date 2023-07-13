@@ -13,7 +13,7 @@ Here's what you need to know:
 
 4. **YOU'RE IN CHARGE**: If any issues arise with the Third Party Software, we cannot be held responsible. By using our Zimaboard, you agree to assume responsibility for any problems that may occur with these programs.
 
-5. **COMMUNITY SUPPORT**: Remember, you are not alone! While our primary support is focused on CasaOS, we encourage you to seek assistance from us and the friendly Zimaboard user community on Discord at https://discord.gg/Gx4BCEtHjx. You can also contact us via email at support@zimaboard.com for any inquiries.
+5. **COMMUNITY SUPPORT**: Remember, you are not alone! While our primary support is focused on CasaOS, we encourage you to seek assistance from us and the friendly Zimaboard user community on Discord at https://discord.gg/Gx4BCEtHjx. You can also contact us via email at support@icewhale.org for any inquiries.
 
 By using Zimaboard, you acknowledge that you have read this notice, understand its contents, and agree to the terms outlined herein.
 
